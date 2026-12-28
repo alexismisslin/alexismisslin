@@ -127,18 +127,18 @@
 </style>
   <defs>
     <linearGradient id="sky" x2="0" y2="1">
-      <stop stop-color="#d6dce4"/>
-      <stop offset=".59" stop-color="#eff2f6"/>
-      <stop offset="1" stop-color="#eff2f6" stop-opacity="0"/>
+      <stop stop-color="#697f9c" stop-opacity=".274"/>
+      <stop offset=".59" stop-color="#6e89ad" stop-opacity=".11"/>
+      <stop offset="1" stop-color="#6e89ad" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="haze" cx=".5" cy=".08" r=".45" gradientTransform="translate(0 -.087) scale(1 2.0889)">
-      <stop stop-color="#93a2c6" stop-opacity=".325"/>
-      <stop offset="1" stop-color="#93a2c6" stop-opacity="0"/>
+      <stop stop-color="#91a4d2" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#91a4d2" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <rect width="820" height="174" rx="16" fill="url(#sky)"/>
   <rect width="820" height="174" rx="16" fill="url(#haze)"/>
-  <path d="M16 .5H804" stroke="#b2bac5"/>
+  <path d="M16 .5H804" stroke="#708198" stroke-opacity=".49"/>
   <g transform="translate(410 0)">
     <g class="notch">
       <g class="moving">
