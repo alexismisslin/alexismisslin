@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="40" viewBox="0 0 90 40" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+  <title>Hemera</title>
+  <style>
+    .still { display: none }
+    @media (prefers-reduced-motion: reduce) { .moving { display: none } .still { display: inline } }
+  </style>
+  <defs>
+    <g id="hours">
+      <rect x="2" y="26.5" width="2.38" height="8.1" rx=".7"/>
+      <rect x="5.61" y="26.5" width="2.38" height="8.1" rx=".7"/>
+      <rect x="9.22" y="26.5" width="2.38" height="8.1" rx=".7"/>
+      <rect x="12.83" y="26.5" width="2.38" height="8.1" rx=".7"/>
+      <rect x="16.44" y="26.5" width="2.38" height="8.1" rx=".7"/>
+      <rect x="20.05" y="26.5" width="2.38" height="8.1" rx=".7"/>
+      <rect x="23.66" y="26.5" width="2.38" height="8.1" rx=".7"/>
+      <rect x="27.27" y="26.5" width="2.38" height="8.1" rx=".7"/>
+      <rect x="30.88" y="26.5" width="2.38" height="8.1" rx=".7"/>
+      <rect x="34.49" y="26.5" width="2.38" height="8.1" rx=".7"/>
+      <rect x="38.1" y="26.5" width="2.38" height="8.1" rx=".7"/>
+      <rect x="41.71" y="26.5" width="2.38" height="8.1" rx=".7"/>
+      <rect x="45.32" y="26.5" width="2.38" height="8.1" rx=".7"/>
+      <rect x="48.93" y="26.5" width="2.38" height="8.1" rx=".7"/>
+      <rect x="52.54" y="26.5" width="2.38" height="8.1" rx=".7"/>
+      <rect x="56.15" y="26.5" width="2.38" height="8.1" rx=".7"/>
+      <rect x="59.76" y="26.5" width="2.38" height="8.1" rx=".7"/>
+      <rect x="63.37" y="26.5" width="2.38" height="8.1" rx=".7"/>
+      <rect x="66.98" y="26.5" width="2.38" height="8.1" rx=".7"/>
+      <rect x="70.59" y="26.5" width="2.38" height="8.1" rx=".7"/>
+      <rect x="74.2" y="26.5" width="2.38" height="8.1" rx=".7"/>
+      <rect x="77.81" y="26.5" width="2.38" height="8.1" rx=".7"/>
+      <rect x="81.42" y="26.5" width="2.38" height="8.1" rx=".7"/>
+      <rect x="85.03" y="26.5" width="2.38" height="8.1" rx=".7"/>
+    </g>
+    <clipPath id="clip">
+      <rect x="22" y="1" width="69" height="21"/>
+    </clipPath>
+    <clipPath id="left-still">
+      <rect x="49.8" y="25" width="40" height="12"/>
+    </clipPath>
+    <clipPath id="left">
+      <rect x="49.8" y="25" width="40" height="12">
+        <animate attributeName="x" values="42.58;42.58;46.19;46.19;49.8" keyTimes="0;0.7684;0.8526;0.9158;1" calcMode="spline" keySplines="0 0 1 1;.32 .72 0 1;0 0 1 1;.32 .72 0 1" dur="3.8s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <linearGradient id="warm" gradientUnits="userSpaceOnUse" x1="42" x2="89">
+      <stop stop-color="#68aaff"/>
+      <stop offset=".54" stop-color="#0969da"/>
+      <stop offset="1" stop-color="#5856cb"/>
+    </linearGradient>
+  </defs>
+  <g class="moving">
+    <g stroke="#0969da" stroke-width="1.42">
+      <circle cx="9" cy="11.6" r="3.65"/>
+      <path d="M9 3.9v1.8M9 17.5v1.8M1.3 11.6h1.8M14.9 11.6h1.8M3.6 6.2l1.2 1.2M13.2 15.8l1.2 1.2M3.6 17l1.2-1.2M13.2 7.4l1.2-1.2"/>
+    </g>
+    <g clip-path="url(#clip)">
+      <g transform="translate(0 -50)" font-size="13.6" fill="#374151" font-weight="550" letter-spacing="-.48">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -25;0 -25;0 -50" keyTimes="0;0.7684;0.8526;0.9158;1" calcMode="spline" keySplines="0 0 1 1;.32 .72 0 1;0 0 1 1;.32 .72 0 1" dur="3.8s" fill="freeze"/>
+        <text x="23" y="16.7">12h 45m</text>
+        <text x="23" y="41.7">11h 45m</text>
+        <text x="23" y="66.7">10h 45m</text>
+      </g>
+    </g>
+    <g fill="#d7dee7">
+      <use href="#hours"/>
+    </g>
+    <g fill="url(#warm)" clip-path="url(#left)">
+      <use href="#hours"/>
+    </g>
+  </g>
+  <g class="still">
+    <g stroke="#0969da" stroke-width="1.42">
+      <circle cx="9" cy="11.6" r="3.65"/>
+      <path d="M9 3.9v1.8M9 17.5v1.8M1.3 11.6h1.8M14.9 11.6h1.8M3.6 6.2l1.2 1.2M13.2 15.8l1.2 1.2M3.6 17l1.2-1.2M13.2 7.4l1.2-1.2"/>
+    </g>
+    <g clip-path="url(#clip)">
+      <g transform="translate(0 -50)" font-size="13.6" fill="#374151" font-weight="550" letter-spacing="-.48">
+        <text x="23" y="16.7">12h 45m</text>
+        <text x="23" y="41.7">11h 45m</text>
+        <text x="23" y="66.7">10h 45m</text>
+      </g>
+    </g>
+    <g fill="#d7dee7">
+      <use href="#hours"/>
+    </g>
+    <g fill="url(#warm)" clip-path="url(#left-still)">
+      <use href="#hours"/>
+    </g>
+  </g>
+</svg>
