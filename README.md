@@ -28,7 +28,7 @@ Apparently, I keep asking the same question.
   <a href="https://alexismisslin.com/en/projects#tempo">Tempo</a> — How many tickets are left?<br clear="left">
 </p>
 
-I’m starting to see a pattern.
+I’m starting to see a pattern...
 
 ---
 
