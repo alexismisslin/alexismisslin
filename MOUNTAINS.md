@@ -15,23 +15,23 @@ Apparently, I keep asking the same question.
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hemera-dark.svg">
-    <img src="./assets/hemera.svg" width="90" height="40" align="middle" alt="">
-  </picture>&emsp;
-  <a href="https://alexismisslin.com/en/projects#hemera">Hemera</a> — How much of my day is left?
+    <img src="./assets/hemera.svg" width="90" height="50" align="left" alt="">
+  </picture>
+  <a href="https://alexismisslin.com/en/projects#hemera">Hemera</a> — How much of my day is left?<br clear="left">
 </p>
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/buck-dark.svg">
-    <img src="./assets/buck.svg" width="90" height="40" align="middle" alt="">
-  </picture>&emsp;
-  <a href="https://alexismisslin.com/en/projects#buck">Buck</a> — How much money is left on this card?
+    <img src="./assets/buck.svg" width="90" height="50" align="left" alt="">
+  </picture>
+  <a href="https://alexismisslin.com/en/projects#buck">Buck</a> — How much money is left on this card?<br clear="left">
 </p>
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/tempo-dark.svg">
-    <img src="./assets/tempo.svg" width="90" height="40" align="middle" alt="">
-  </picture>&emsp;
-  <a href="https://alexismisslin.com/en/projects#tempo">Tempo</a> — How many tickets are left?
+    <img src="./assets/tempo.svg" width="90" height="50" align="left" alt="">
+  </picture>
+  <a href="https://alexismisslin.com/en/projects#tempo">Tempo</a> — How many tickets are left?<br clear="left">
 </p>
 
 I’m starting to see a pattern.
