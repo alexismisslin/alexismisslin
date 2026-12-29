@@ -14,20 +14,17 @@ Apparently, I keep asking the same question.
 
 <p>
   <a href="https://alexismisslin.com/en/projects#hemera">
-    <img src="./assets/hemera.svg#gh-light-mode-only" width="90" height="50" align="left" alt="">
-    <img src="./assets/hemera-dark.svg#gh-dark-mode-only" width="90" height="50" align="left" alt="">
+    <img src="./assets/hemera.svg?v=2" width="90" height="50" align="left" alt="">
     Hemera</a> — How much of my day is left?<br clear="left">
 </p>
 <p>
   <a href="https://alexismisslin.com/en/projects#buck">
-    <img src="./assets/buck.svg#gh-light-mode-only" width="90" height="50" align="left" alt="">
-    <img src="./assets/buck-dark.svg#gh-dark-mode-only" width="90" height="50" align="left" alt="">
+    <img src="./assets/buck.svg?v=2" width="90" height="50" align="left" alt="">
     Buck</a> — How much money is left on this card?<br clear="left">
 </p>
 <p>
   <a href="https://alexismisslin.com/en/projects#tempo">
-    <img src="./assets/tempo.svg#gh-light-mode-only" width="90" height="50" align="left" alt="">
-    <img src="./assets/tempo-dark.svg#gh-dark-mode-only" width="90" height="50" align="left" alt="">
+    <img src="./assets/tempo.svg?v=2" width="90" height="50" align="left" alt="">
     Tempo</a> — How many tickets are left?<br clear="left">
 </p>
 
