@@ -38,6 +38,5 @@ I’m starting to see a pattern...
   <strong>Always happy to chat about interesting projects.</strong><br>
   <a href="https://alexismisslin.com/en">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://alexismisslin.com/en/stack">How I work</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/alexis-misslin/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:alexismisslin@gmail.com">Email</a>
+  <a href="https://www.linkedin.com/in/alexis-misslin/">LinkedIn</a>
 </p>
