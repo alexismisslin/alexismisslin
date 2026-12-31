@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="224" viewBox="0 0 800 224">
+  <title>Hemera — How much of my day is left?</title>
+  <style>
+    .knock {fill:#fa917e}
+    @keyframes sunset { 0%,3.2%,100% {transform:translateY(0)} 27.8%,86.5% {transform:translateY(4px)} }
+    @keyframes tide { 0%,100% {transform:translateX(0)} 25% {transform:translateX(1px)} 75% {transform:translateX(-1px)} }
+    @media (prefers-reduced-motion:no-preference) {
+      #pxsun {animation:sunset 11.85s 3.15s infinite both steps(4,end)}
+      #pxwater {animation:tide 3.2s 3.15s infinite steps(2,end)}
+    }
+  </style>
+  <defs>
+    <filter id="ink" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <g transform="translate(0 0)">
+    <path d="M0 0H800V224H0Z" fill="#f9f3e9"/>
+    <rect width="800" height="158" fill="#fa917e"/>
+    <g transform="translate(273.13 21.33) scale(5.767)" fill="#772336" shape-rendering="crispEdges">
+      <defs><clipPath id="pxsky"><path d="M0 0H44V13H0Z"/></clipPath></defs>
+      <g clip-path="url(#pxsky)">
+      <g id="pxsun" transform="translate(0 4)">
+      <path d="M19 4h6v1h2v2h1v2h1v5H15V9h1V7h1V5h2Z"/>
+      <path d="M21 0h2v3h-2zM11 2h2v1h1v1h1v2h-2V5h-1V4h-1zM33 2h-2v1h-1v1h-1v2h2V5h1V4h1zM8 9h5v2H8zM31 9h5v2h-5z"/>
+      </g>
+      </g>
+      <path d="M4 12h36v2H4Z"/>
+      <g id="pxwater"><path d="M10 15h11v2H10zM23 15h10v2H23zM15 18h13v2H15z"/></g>
+    </g>
+    <rect width="800" height="224" filter="url(#ink)" opacity=".18" style="mix-blend-mode:multiply"/>
+    <g fill="#232a23" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif">
+      <text x="20" y="200" font-size="29" font-weight="700" letter-spacing="-.8">Hemera</text>
+      <text x="147" y="198" font-size="19" letter-spacing="-.44">How much of my day is left?</text>
+    </g>
+    <g fill="#232a23" text-anchor="end" font-weight="bold" font-size="19" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="-.5">
+    <clipPath id="time"><rect x="650" y="176" width="132" height="30"/></clipPath>
+    <style>
+      @keyframes day { 0%,3.2%,100% {transform:translateY(0)} 27.8%,86.5% {transform:translateY(-320px)} }
+      @media (prefers-reduced-motion:no-preference) { .time {animation:day 11.85s 3.15s infinite both steps(10,end)} }
+    </style>
+    <g clip-path="url(#time)">
+      <g class="time" transform="translate(0 -320)">
+        <text x="780" y="198">10h 45m</text>
+        <text x="780" y="230">10h 35m</text>
+        <text x="780" y="262">10h 10m</text>
+        <text x="780" y="294">09h 30m</text>
+        <text x="780" y="326">08h 40m</text>
+        <text x="780" y="358">07h 45m</text>
+        <text x="780" y="390">06h 50m</text>
+        <text x="780" y="422">06h 00m</text>
+        <text x="780" y="454">05h 15m</text>
+        <text x="780" y="486">04h 45m</text>
+        <text x="780" y="518">04h 30m</text>
+      </g>
+    </g>
+    </g>
+  </g>
+</svg>

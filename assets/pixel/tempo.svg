@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="232" viewBox="0 0 400 232">
+  <title>Tempo — How many tickets are left?</title>
+  <style>
+    .knock {fill:#c895d6}
+    @keyframes point {
+      0%,34.6% {transform:translate(21px,13px);opacity:1}
+      43.8%,47.7% {transform:translate(13px,8px);opacity:1}
+      54%,86.5% {transform:translate(21px,13px);opacity:0}
+      100% {transform:translate(21px,13px);opacity:1}
+    }
+    @keyframes check { 0%,45%,93%,100% {opacity:0} 45.1%,92.9% {opacity:1} }
+    @keyframes tap { 0%,45%,49%,100% {transform:translateY(0)} 47% {transform:translateY(-2px)} }
+    @keyframes remaining { 0%,45%,93%,100% {opacity:1} 45.1%,92.9% {opacity:0} }
+    .px-arrow {opacity:0}
+    @media (prefers-reduced-motion:no-preference) {
+      .px-arrow {animation:point 11.85s 3.15s infinite both steps(9)}
+      .px-mark {animation:check 11.85s 3.15s infinite both steps(1), tap 11.85s 3.15s infinite both steps(2)}
+      .after {animation:check 11.85s 3.15s infinite both steps(1)}
+      .before {animation:remaining 11.85s 3.15s infinite both steps(1)}
+    }
+  </style>
+  <defs>
+    <filter id="ink" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <g transform="translate(12 0)">
+    <path d="M0 0H388V232H0Z" fill="#f9f3e9"/>
+    <rect width="388" height="160" fill="#c895d6"/>
+    <g transform="translate(124.95 23.99) scale(4.87)" fill="#205b42" shape-rendering="crispEdges">
+      <path fill-rule="evenodd" d="M1 3h21v19H1zM4 6v13h15V6z"/>
+      <path class="px-mark" d="M7 11h3v2h2v-2h2V9h2V7h2V5h2V3h2V1h2V0h4v3h-2v2h-2v2h-2v2h-2v2h-2v2h-2v2h-2v2h-4v-2H8v-2H7z" stroke="#c895d6" stroke-width="2.25" paint-order="stroke"/>
+      <path class="px-arrow" d="M0 0h1v1h1v1h1v1h1v1h1v1h1v1h1v1h1v1H5v2h1v2H4v-2H3V8H2v1H1v1H0z" stroke="#c895d6" stroke-width="2" paint-order="stroke"/>
+    </g>
+    <rect width="388" height="232" filter="url(#ink)" opacity=".18" style="mix-blend-mode:multiply"/>
+    <g fill="#232a23" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif">
+      <text x="18" y="190" font-size="25" font-weight="700" letter-spacing="-.8">Tempo</text>
+      <text x="18" y="216" font-size="18" letter-spacing="-.44">How many tickets are left?</text>
+    </g>
+    <g fill="#232a23" text-anchor="end" font-weight="bold" font-size="18" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="-.5">
+      <text x="370" y="190" class="before" opacity="0">2 of 2</text>
+      <text x="370" y="190" class="after">1 of 2</text>
+    </g>
+  </g>
+</svg>
